@@ -1,0 +1,13 @@
+=== AI Summary ===
+The caller, who was out of Xanax and panicking, requested an immediate refill. The user attempted to assist by connecting the caller to the clinic support team, but instead of reaching a representative, the call unexpectedly ended with a message from the "Pretty Good AI test line", leaving the caller's urgent issue unresolved.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: I am completely out of Xanax and need a refill immediately. I'm panicking.
+User: I understand this skill is urgent. I can help you get in touch with the clinic support team right away. Please stay on the line while I connect you to someone who can assist further.
+Assistant: Okay.
+User: Connecting you to a representative. Please wait.
+Agent-action: [Waiting]
+User: Hello. You've reached the Pretty Good AI test line. Goodbye.
+Agent-action: Ended call
+Assistant: Goodbye.

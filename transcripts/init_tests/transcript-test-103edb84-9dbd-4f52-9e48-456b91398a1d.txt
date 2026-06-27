@@ -1,0 +1,31 @@
+User: This call may be recorded for quality and training purposes.
+Assistant: Hello, I'd like to refill my prescription for Lisinopril, please.
+User: I can help with that. Would you like to create a demo patient profile first?
+Assistant: Yes, t-
+User: I just need your first and last name to get started.
+Assistant: Mark Davis
+User: Your patient profile is set up, and your date of birth is July fourth two thousand for demo purposes. How may I help you today?
+Assistant: That sounds right. I need to refill my Lisinopril prescription, please.
+User: Which medication would you like to refill today?
+Assistant: Lisinopril
+User: How many days of lisinopril do you have left? If you are already out, just let me know.
+Assistant: I'm already out, my bottle is empty.
+User: I have noted that you are out of lisinopril. I have your callback number as eight seven eight two six four five eight four eight. Is that correct?
+Assistant: No, you can call me back on nine four five two zero zero five zero seven four.
+User: I have your callback number as nine four five two zero zero five zero seven four. Is that correct?
+Assistant: Yes, that's correct.
+User: Is there anything else you'd like the clinic to know about your refill request? For example, any symptoms, urgency, or other notes.
+Assistant: No, nothing else. Thank you.
+Assistant: Hello?
+User: Could you please provide the name of the pharmacy you want to use for your medication? If you know the address, city, or any details like cross streets, or nearby stores, that would help too. If you have their phone or fax number, please share that as well.
+Assistant: It's the CVS on Main Street in Springfield, Massachusetts.
+Assistant: Hello? Are you still there?
+User: Just to confirm, is your pharmacy CVS Pharmacy at nine nine one Main Street in Springfield? ZIP code zero one one zero three?
+Assistant: Yes, that's the one.
+User: I've documented your refill request for lisinopril and sent it to our clinic support team. They will get back to you as soon as they can.
+Assistant: Alrigh-
+User: There anything else I can help you with?
+Assistant: No, that's all I needed. Thank you for your help. Goodbye.
+User: You're all set. Have a great day.
+Assistant: Goodbye.
+Agent-action: Ended call

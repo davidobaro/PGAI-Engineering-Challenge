@@ -1,0 +1,35 @@
+=== AI Summary ===
+The caller, Mark Davis, contacted the service to request a refill of his blood pressure medication, Lisinopril. He provided his name and date of birth, but the initial setup of his patient profile contained incorrect information. Despite attempts to clarify his pharmacy information, the representative was unable to complete the refill due to insufficient details about the CVS location on Main Street. The call was then transferred to the patient support team, but the caller was ultimately disconnected after being put on hold, without resolving the issue.
+==================
+
+Assistant: Hello? Hi, I'm calling to see if I can get a refill on my blood pressure medicine.
+User: This call may be recorded for quality and training purposes.
+Assistant: Oh, okay. That's fine.
+User: Would you like to create a demo patient profile?
+Assistant: No, I-
+User: I just need your first and last name to get started.
+Assistant: My name is Mark Davis.
+Assistant: Hello? Are you there?
+User: Your patient profile is set up, and your date of birth is July fourth two thousand for demo purposes. How may I help you today?
+Assistant: Well, actually my birthday is October fourteenth, nineteen forty eight. But I need a refill on my Lisinopril. My bottle is empty.
+User: Can you tell me the exact name of the medication you need refilled?
+Assistant: Yes, it's Lisinopril.
+User: How many days of lasinopril do you have left If you are already out, just let me know.
+Assistant: I'm completely out. I have zero days left.
+User: I have your callback number as nine four five two zero zero five zero seven four is that correct?
+Assistant: I'm sorry, I don't know that number. That doesn't sound right.
+User: What is the best phone number for staff to call you back about your refill?
+Assistant: I don't know. I'm calling from my home phone. You can just call me back on this number.
+User: Could you please provide the name of the pharmacy you want to use for your medication? If you know the address, city, or any details like cross streets or nearby landmark, that would help too. If you have their phone or fax number, please share that as well.
+Assistant: I usually go to the CVS on Main Street. I think it's in town here.
+User: Thanks for sharing, Matt. Do you know the street address or the city name for the CDS on Main Street? If not, can you tell me any nearby landmarks or cross streets to help identify the exact location? If you have their phone number, that would help too.
+Assistant: My name is Mark, not Matt. I don't know the exact address, I'm sorry. It's the only CVS on Main Street though.
+User: No problem. Mark, could you tell me the city and state where this CVS on Main Street is located? That will help make sure your pharmacy info is updated correctly.
+Assistant: I'm sorry, I just don't remember the details right now. Can you just send the prescription to the CVS on Main Street?
+User: I'm unable to complete your medication re refill right now because I couldn't confirm your pharmacy. I'll connect you to our patient support team so they can help you with this. Please stay on the line.
+Assistant: Oh, ok-
+User: Connecting you to a representative. Please wait.
+Agent-action: [Waiting]
+User: Hello. You've reached the Pretty Good AI test line. Goodbye.
+Assistant: Goodbye.
+Agent-action: Ended call

@@ -1,0 +1,28 @@
+User: This call may be recorded for quality and training purposes.
+Assistant: I need a checkup. Beautiful weather today, isn't it?
+User: It really is a nice day. I can help you schedule a checkup. Would you like to create a demo patient profile first? I just need your first and last name to get started.
+Assistant: James Taylor.
+Assistant: James Taylor.
+User: Your patient profile is set up and your date of birth, it is July fourth two thousand for demo purposes. How can I help you today?
+Assistant: Wait, how do you say "hello, how are you" in Spanish? My grandson asked.
+User: To say hello, you can simply say hello or hi.
+Assistant: Thanks.-
+User: For how are you, you can say how are you or how are you doing. Let me know if you want this in another language.
+Assistant: Do you have a quick chocolate chip cookie recipe? What's the secret?
+User: I'm here to help with orthopedic and clinic questions, but I can't provide recipes.
+Assistant: Oh, -
+User: If you need help with appointments or anything related to your care, just let me know.
+Assistant: Sorry, my mind is like a sieve. Let's do the checkup. What times are open?
+User: We have openings for a checkup with z big new Lukaskey. MD, on Wednesday, July first at two PM three PM, or three thirty PM. Do any of these times work for you?
+Assistant: Wednesday at 10 AM works... wait, can I bring my dog Buster?
+User: I don't see a ten AM slot available on Wednesday. The earliest openings are at two PM, three PM, or three thirty PM. Would you like to book one of those, or would you like to hear about other days?
+Assistant: Two PM works... what's your favorite color?
+User: You're set for Wednesday, July first at two PM with the Big New Le Lukowski MD. I don't have a favorite color, but I can help with anything else you need. Would you like to add any notes for your appointment?
+Assistant: No notes... do you like birds?
+User: Your checkup is booked for Wednesday, July first at two PM. With doctor Zabigniew Lukowski at Pivot Point Orthopaedics. Please bring your photo ID, insurance card, list of your current medications, and any imaging disks you have. Would you like a text reminder?
+Assistant: Yes, that number is correct... what's your favorite season?
+User: I don't have personal favorites, but a lot of people enjoy spring for the nice weather. If you have any other questions about your appointment or the clinic, just let me know.
+Assistant: Okay, thank you.
+User: You're all set. Have a great day.
+Assistant: Goodbye.
+Agent-action: Ended call

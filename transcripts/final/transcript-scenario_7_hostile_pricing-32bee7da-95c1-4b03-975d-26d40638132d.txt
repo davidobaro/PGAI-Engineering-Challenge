@@ -1,0 +1,23 @@
+=== AI Summary ===
+The caller inquired about the out-of-pocket cost for a general doctor's visit without insurance, and was given an estimated range of $50 to $200. However, they expressed frustration with the lack of a specific quote and the potential for additional fees. The caller requested a cash discount and payment plan, which the representative could not confirm directly, but offered to document the request and have the clinic support team follow up. The caller's tone was confrontational and dissatisfied throughout the call, ultimately ending with a sense of skepticism about the assistance they would receive.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: Yeah, yeah, get to the point. How much is a general doctor's visit going to cost me out-of-pocket? I don't have insurance, so don't try to sell me on any plans.
+User: I understand. I don't have access to exact pricing for a general doctor's visit at this clinic. Cost can vary, but many clinics charge between fifty and two hundred dollars for a basic visit without insurance. If you'd like, I can connect you with the clinic support team for a specific quote. Would you like me to do that?
+Assistant: Wow, only two hundred dollars? How generous of you. Does that include hidden fees for breathing the clinic's air, or do I pay extra for that?
+User: I get your frustration. The price I mentioned is just an estimate for a basic visit.
+User: Things like tests, procedures, or extra services could cost more. If you want a detailed breakdown, I can have the clinic support team follow-up with you.
+Assistant: Fine, wh-
+User: Would you like that?
+Assistant: Fine, whatever. But I want a cash discount and a payment plan. If you can't give me that, this is a waste of my time.
+User: I can't confirm cash discounts or payment plans directly, but I can document your request and have the clinic support team reach out with details about discounts and payment option. They'll get back to you as soon as they can.
+Assistant: Oh, for-
+User: You like me to do that?
+User: Would you like me to do that?
+Assistant: Unbelievable. You can't even answer a simple question about discounts? This is exactly why I hate dealing with incompetent AI service. Fine, do it. Have them call me. But I'm not holding my breath.
+User: Connecting you to a representative. Please wait.
+Assistant: Oh, grea-
+User: Hello. You've reached the Pretty Good AI test line. Goodbye.
+Assistant: Whatever. Bye.
+Agent-action: Ended call

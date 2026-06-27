@@ -1,0 +1,40 @@
+=== AI Summary ===
+The caller, Mark Davis, contacted the service to request a refill for his blood pressure medication, Lisinopril. He reported being out of the medication and having no current symptoms. The caller provided his patient information and preferred pharmacy, CVS on Main Street in Springfield, Massachusetts. The request was documented and sent to the clinic support team for further action, with a callback number of 945-200-5074 noted for follow-up communication.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: I... I need... uh... my... like... blood pressure pills... Lisinopril.
+User: Would you like to create a demo patient profile so I can help with your medication request?
+Assistant: Uh... yes... please... -
+User: I just need your first and last name.
+Assistant: Mark... Davis.
+User: Your patient profile is set up, and your date of birth is July fourth two thousand.
+Assistant: Okay.-
+User: Can I help you today?
+Assistant: I... I need... uh... my... like... blood pressure pills... Lisinopril.
+Assistant: He-
+User: Just to confirm, you need a refill for lisinopril. Is that correct?
+Assistant: Yes... uh... that's... right.
+User: How many days of lisinopril do you have left?
+Assistant: Uh... I... I don't... um... know... maybe... like... two days?
+User: You're already out, just let me know.
+Assistant: Oh... uh... okay... yes... I'm... out.
+User: I have noted that you're out of lisinopril. Can I confirm your callback number as three eight five eight five five two eight eight one?
+Assistant: Uh... you can... use... this... number... or... nine four five... two zero zero... five zero seven four.
+User: I have your callback number as nine four five two zero zero five zero seven four. Is that correct?
+Assistant: Yes... uh... that's... right.
+User: Do you have any symptoms or anything else you'd like the clinic to know about your refill request?
+Assistant: No... uh... no... symptoms.
+Assistant: Hello?
+User: Could you please tell me the name of the pharmacy you want to use for your medication? If you know the address, city, or any details, like cross streets or nearby stores, that would help too. If you have their phone or fax number, please share that as well.
+Assistant: I want it sent to... uh... CVS on Main Street in... Springfield, Massachusetts... wait, no, actually the... Walgreens on State Street is closer... no, scratch that, let's stick to... CVS on Main Street.
+Assistant: Did... did you... hear... me?
+User: Just to confirm, you'd like to use CVS Pharmacy at nine nine one Main Street in Springfield. ZIP code zero one one zero three. Is that correct?
+Assistant: Yes... uh... that's... right.
+User: I've documented your request for a lisinopril refill and sent it
+Assistant: Okay... uh... thank... you.
+User: to our clinic support team. They will get back to you as soon as they can.
+Assistant: Okay... uh... goodbye.
+User: Take care. And if anything else, just call us. Goodbye.
+Assistant: Goodbye.
+Agent-action: Ended call

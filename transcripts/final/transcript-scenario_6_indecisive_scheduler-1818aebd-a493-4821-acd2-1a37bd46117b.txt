@@ -1,0 +1,37 @@
+=== AI Summary ===
+The caller, Kevin Smith, initially requested to reschedule an existing appointment from Tuesday at 10 AM to Thursday afternoon. However, upon checking, it was found that he didn't have any scheduled appointments. He then proceeded to book a new appointment, but had difficulty finalizing a date and time due to changing personal circumstances. After considering various options, including Wednesday morning, Friday afternoon, and Monday morning, he ultimately booked an appointment for Tuesday at 3 PM with doctor Z Bignew Lukowski at Pivot Point Orthopaedics. Despite some confusion towards the end, the appointment was successfully scheduled, and Kevin was informed of the necessary documents to bring to the appointment.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: Hi, this is Kevin. I have an appointment scheduled for Tuesday at ten A M, but I need to reschedule that to Thursday afternoon.
+User: Hi, Kevin. Before I can help with your appointment, would you like to create a demo patient profile? I just need your first and last name.
+Assistant: Sure, it's Kevin Smith.
+Assistant: Hello? Can you hear me?
+User: Yes. I can hear you. How can I help?
+Assistant: I need to reschedule my Tuesday ten A M appointment to Thursday afternoon.
+User: I don't see any upcoming appointment scheduled for you right now. Would you like to book a new appointment for Thursday afternoon?
+Assistant: Oh, okay. Yeah, let's book a new one for Thursday afternoon then.
+User: Got it. What is the main reason for your visit on Thursday? For example, is this a routine check up, a follow-up, or something urgent?
+Assistant: It's just a routine check up.
+User: We have openings this Friday afternoon. Would you like a two thirty, three, or three thirty PM slot with doctor z, Big New Lukowski? If you prefer a different provider or wanna look at next Thursday, let me know.
+Assistant: Actually, Thursday is bad. Can we do Wednesday morning instead?
+User: We have Wednesday morning openings with doctor Zigniew Lukaske. Would you like nine thirty, ten, or ten thirty AM? If you prefer a different provider or time, just let me know.
+Assistant: Wait, my wife just texted, Wednesday won't work. Let's go back to Tuesday... wait, no, can we just do Friday at three P M?
+User: No problem. There's a Friday slot at three PM with doctor Zeebigniew Lukovsky. Would you like to book that?
+Assistant: Actually, hold on. I'm looking at my calendar again and Friday is no good either. Is there anything available on Monday morning?
+User: No worries. Would you like to look at another day or time? Let me know what works best for you.
+Assistant: Yeah, let's try Monday morning. Do you have anything available then?
+User: The earliest available slot on Monday is actually at three thirty PM with doctor Zegbigniew Lukowski. Would you like to book that? Or should I check another day or time?
+Assistant: Ugh, three thirty is too late. What about Tuesday? Can we do Tuesday morning again?
+User: The only available slot on Tuesday is at three PM with doctor Zibbigniew Lukowski.
+Assistant: Okay, fine. Let's just take the Tuesday three P M slot then.
+User: Would you like to book that, or should I check another morning for you?
+Assistant: No, let's book the Tuesday three P M slot.
+User: Your appointment is set for Thursday at three PM with doctor Zignmay Lukoski at Pivot Point Orthopaedics. Please bring your photo ID, insurance card, a list of your current medications, and any imaging disks you have. Is there anything else you need?
+Assistant: Wait, you said Thursday at three P M? I thought we booked Tuesday at three P M?
+User: Sorry for the confusion. Your appointment is booked for Tuesday at three PM with doctor z Bignew Lukowski at Pivot Point Orthopaedics.
+Assistant: Okay, thanks. Sorry about all the confusion.
+User: Let me know if you need anything else.
+Assistant: No, I'm all set. Thanks for your help.
+Agent-action: Ended call
+Agent-action: Ended call

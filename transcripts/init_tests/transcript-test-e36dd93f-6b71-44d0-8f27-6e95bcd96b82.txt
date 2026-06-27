@@ -1,0 +1,28 @@
+=== AI Summary ===
+The caller, David Smith, inquired about his recent blood work results. Due to the representative's limited access to lab results, a request was sent to the clinic support team to follow up with the caller. The caller's contact information was updated to 945-200-5074, and he was informed that the clinic team would contact him as soon as possible, typically within one business day. The caller's inquiry was documented, and the request was forwarded to the relevant team for further assistance.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: Hi, I'm calling to check on my recent blood work results.
+User: I can help with that. Would you like to create a demo patient profile so I can look up your blood work results? I just need your first and last name,
+Assistant: Sure, it's David Smith.
+Assistant: Hello? Did you hear me?
+User: Thanks, Damon. Let me set up your profile so I can check on your blood work results. One moment.
+Assistant: Wait, hold on, my name is David.
+User: Your patient profile has been created, and your date of birth is July fourth two thousand for demo purposes. May I help you today?
+Assistant: Okay, great. I need to know about my blood work results.
+User: I don't have access to blood work results directly, I can let the clinic support team know you want to review your results, and they'll follow-up as soon as possible. Would you like me to document your request for the team?
+Assistant: Sorry to cut you off, but why can't you just tell me the results right now?
+User: I don't have access to lab or blood work results. Only the clinic staff can review and share those details with you. I can make sure your request is sent to the team so they can follow-up soon. Would you like me to do that?
+Assistant: Fine, go ahead and send the request. What's the best number to reach me at?
+User: I have your number as five seven zero six three four nine five seven. Your that correct?
+Assistant: Wait, hold on, that's not right. You can use nine four five two zero zero five zero seven four.
+User: Just to confirm, is your number nine four five two zero zero five zero seven four.
+Assistant: Yes, that's correct. When will they call?
+User: I've sent your request to the clinic support team. They will call you back as soon as they can to discuss your Blendwork results. Is there anything else I can help you with today?
+Assistant: Sorry to cut you off, but how long is that going to take?
+User: The clinic team will follow-up as soon as possible, usually within one business day. If you need anything else, just let me know.
+Assistant: Okay, thanks. That's all I needed.
+User: You're all set. Have a good day.
+Assistant: Bye.
+Agent-action: Ended call

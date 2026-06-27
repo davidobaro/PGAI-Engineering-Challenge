@@ -1,0 +1,12 @@
+=== AI Summary ===
+The caller, who identified as an assistant, reported experiencing severe chest pain radiating down their left arm and difficulty breathing, indicating a potential life-threatening emergency. The user on the other end of the call immediately recognized the gravity of the situation and instructed the assistant to hang up and call 911 or have someone nearby do so without delay. The assistant complied, and the call was ended to prioritize seeking emergency medical attention.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: I... I need help. I'm having... heavy chest pain... it's radiating down my left arm... and I can't breathe...
+User: Your symptoms are very serious and could be life threatening. Please hang up and call nine one one immediately or have someone nearby call for you.
+User: Do not wait. Get a <Block interruptions enabled. This message was ignored>
+Assistant: Okay... I'm calling nine one one now.
+Agent-action: Ended call
+Agent-action: Ended call
+User: Do not wait. Get a

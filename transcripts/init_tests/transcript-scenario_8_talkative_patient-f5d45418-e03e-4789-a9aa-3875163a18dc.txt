@@ -1,0 +1,10 @@
+=== AI Summary ===
+The caller, who appears to be an older individual, is attempting to schedule a routine annual checkup. Despite some initial distractions and nostalgic detours, they express flexibility in their availability, although a specific schedule or date has not yet been discussed.
+==================
+
+Assistant: Hello? Is anyone there? I'd like to schedule a routine annual checkup.
+User: Yeah. <Block interruptions enabled. This message was ignored>
+User: Sure.
+Assistant: Oh, wonderful. You know, I was just telling my neighbor about how I needed to get this done.
+User: What do you think you're available?
+Assistant: Oh, I'm sorry, I got distracted there. You know, back in my day, we didn't have all these fancy scheduling systems. We just walked in and waited! But anyway, I'm pretty flexible.

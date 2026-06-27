@@ -1,0 +1,54 @@
+=== AI Summary ===
+The caller attempted to schedule a routine physical exam for their daughter, Emily, but was unable to find a suitable appointment time as the clinic only offers weekday appointments and they are only available on Saturdays or Sundays. The caller requested recommendations for urgent care centers or clinics with weekend hours, but the representative was unable to provide a list. Ultimately, the caller decided to look for alternative options and ended the call.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: Hi, I'd like to schedule a routine physical exam for my daughter, Emily.
+User: I can help with that.
+Assistant: Great. I need to get he-
+User: Before we schedule Emily's appointment, would you like to create a demo patient profile for her? I just need her first and last name.
+Assistant: Sure, go ahead.
+User: Great. Please tell me Emily's last name.
+Assistant: Smith.
+Assistant: Her last name is Smith.
+User: Emily's patient profile is set up. And her date of birth is July fourth two thousand. How can I help you today?
+Assistant: That works. I'd like to schedule her physical exam.
+User: Just to confirm, you'd like to book a general office visit for a routine physical exam for Emily Smith.
+Assistant: Yes, tha-
+User: Is that correct?
+Assistant: Yes, that is correct.
+User: Do you have a preferred provider for Emily's physical exam, or would you like to see the first available?
+Assistant: The first available is fine.
+User: We have openings for a physical exam, the Friday, June twenty sixth.
+Assistant: I'm sorry-
+User: You like ten thirty AM with doctor Zhibin Yulakowski? Ten thirty AM with doctor Kelly Noble?
+Assistant: No, I can'-
+User: Or eleven AM with doctor Kelly Noble.
+Assistant: I can't do a weekday. I'm strictly only available on Saturdays or Sundays.
+User: Let me check for weekend availability for Emily's physical exam. One moment.
+Assistant: Okay.
+User: It looks like there are
+Assistant: Okay.
+User: At the moment, there are no weekend appointments available for Emily's physical exam.
+Assistant: Oh, I see.
+User: You like me to check for the next available Saturday or Sunday after July first?
+Assistant: Yes, please check.
+User: Or would you prefer to be added to a wait list for weekend openings?
+Assistant: Checking for openings would be best.
+User: There are still no weekend appointments available through July ninth.
+Assistant: Okay, so -
+User: Would you like me to keep checking further out, or would you prefer to be notified if a Saturday
+User: or Sunday slot opens up?
+Assistant: I'm just wondering, are you closed on weekends?
+User: It appears that there are no weekend appointments available. Which likely means the clinic does not offer appointments on Saturdays or Sundays. Would you like to book the earliest weekday slot, or should I keep checking for any future weekend openings just in case?
+Assistant: Since you don't have weekend hours, could you recommend an urgent care or another clinic that might be open on Saturdays or Sundays?
+User: I don't have a list of urgent care centers or other clinics with weekend hours. For care on Saturdays or Sundays, I recommend searching for urgent care locations in your area online or calling your insurance provider for options?
+Assistant: Okay, than-
+User: If you need immediate help
+User: , you could always call nine one one. You like to continue looking for a weekday appointment here?
+Assistant: No, I can't do weekdays. Thank you for your help anyway.
+User: We only have appointments available on weekdays, and there aren't any weekend options. Would you like to look at weekday times for Emily's physical exam?
+Assistant: No, thank you. I'll have to find somewhere else. Have a good night.
+User: If you ever need us in the future, feel free to reach out.
+Agent-action: Ended call
+Assistant: You too. Bye.

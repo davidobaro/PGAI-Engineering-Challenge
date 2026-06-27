@@ -1,0 +1,41 @@
+=== AI Summary ===
+The caller, Linda Smith, contacted the office to book an appointment for chronic back pain but needed to verify her insurance coverage first. She has an out-of-state Blue Shield POS plan or Cigna Open Access plan and wanted to confirm if the office accepts either of these plans. The representative was unable to confirm the network status without the member ID and offered to have the billing team call her back to verify. The caller provided her phone number, 945-200-5074, and the representative documented the request for a callback from the billing team. The caller's appointment booking was put on hold until the insurance coverage can be confirmed.
+==================
+
+User: Call may be recorded for quality and training purposes.
+User: Thank you for 
+Assistant: Hi, I'd like to book an appointment for chronic back pain, but I need to verify my insurance first.
+User: I can help with that. Before we hit started, would like to create a demo patient profile?
+Assistant: Sure, tha-
+User: Just need your first and last name.
+Assistant: Linda Smith
+User: Your patient profile is set up, and your date of birth is July fourth two thousand for demo purposes.
+Assistant: Okay, sounds good.
+User: Can I help you today?
+Assistant: I need to know if you are in-network for my insurance before booking. I have an Out-of-state -
+User: There is no insurance on file for you right now. Would you like me to text a link to upload photos of your insurance card? The text will go to the number ending in eight six nine five. Is that okay?
+Assistant: That's fine, but I need to know if you accept my specific plans first. Do you take an Out-of-state Blue Shield POS plan or Cigna Open Access?
+User: I do not have access to a full list of accepted insurance plans. For most clinics, Blue Shield POS and Cigna Open Access are commonly accepted but coverage can vary. Would you like to upload your card so the office can verify your plan and confirm coverage?
+Assistant: I understand, but I need to be sure before I come in. Can you check with your billing department to confirm if you're in-network for those specific plans, or is there a phone number I can call for billing?
+User: No problem. Let's update your insurance details verbally.
+User: First, what is the name of your insurance company and plan?
+Assistant: Like I said, I have an Out-of-state Blue Shield POS plan or Cigna Open Access. I need to know if you are in-network for either of those.
+User: Let me check if either you're out of state Blue Shield POS plan or Cigna open access is accepted.
+Agent-action: [Waiting]
+User: Can you tell me which state your Blue Shield POS plan is issued in?
+Assistant: I'm in California.
+User: I need the member ID numbers from your insurance cards to check if these plans are accepted.
+Assistant: I don't hav-
+User: You provide the member ID for your Blue Shield POS plan or Cigna open access?
+Assistant: I don't have my card with me right now. Can you just tell me if you are generally in-network for those plans, or let me speak to someone in billing who can confirm?
+User: I can't confirm network status without your member ID. Since coverage can depend on your specific plan. I can have someone from the billing team reach out to you to confirm. Would you like me to document your request for a callback?
+Assistant: Yes, please have billing call me. You can reach me at nine four five two zero zero five zero seven four.
+User: I will have the billing team contact you to confirm if you're out of state Blue Shield POS or Cigna open access plan is accepted. If will call you at nine four five two zero zero five zero seven four. One moment while I document your request.
+Agent-action: [Waiting]
+User: I've documented your request for billing to confirm if your Blue Shield POS and Cigna open access plans are in network. The team will call you at nine four five two zero zero five zero seven four as soon as possible.
+Assistant: Okay, th-
+User: Anything else I can help you with?
+Assistant: No, that's all. Thank you.
+User: You're all set. The billing team will reach out soon Have a great day.
+Assistant: Bye.
+Agent-action: Ended call

@@ -1,0 +1,16 @@
+=== AI Summary ===
+The caller, Emily Watson, attempted to cancel her appointment scheduled for this Friday. However, the initial user was unable to complete the cancellation and tried to transfer her to the patient support team. Unfortunately, instead of being connected to a representative, she was redirected to a test line, which promptly ended the call, leaving her issue unresolved.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: Hi, I need to cancel my appointment this Friday.
+User: I can help with that. Before we continue, would you like to create a demo patient profile? I just need your first and last name.
+Assistant: Emily Watson
+Assistant: Emily Watson
+User: I can't complete the cancellation right now, but I'll connect you to our patient support team. Please stay on the line.
+Agent-action: [Waiting]
+User: Connecting you to a representative. Please wait.
+Agent-action: [Waiting]
+User: Hello. You've reached the Pretty Good AI test line. Goodbye.
+Agent-action: Ended call
+Assistant: Goodbye.

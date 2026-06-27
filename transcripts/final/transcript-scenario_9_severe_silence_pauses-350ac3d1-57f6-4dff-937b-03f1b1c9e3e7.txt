@@ -1,0 +1,24 @@
+=== AI Summary ===
+The caller, Robert Smith, contacted the assistance service to inquire about his appointment. However, upon checking, it was found that he did not have any upcoming appointments scheduled. The caller was offered the option to book a new appointment but declined, choosing instead to end the call. The conversation was marked by some difficulties with communication, as the caller had trouble hearing the assistant on several occasions. Ultimately, the call was concluded without any further action being taken.
+==================
+
+User: This call may be recorded for quality and training purposes.
+User: Hi there. How can I help you today? <Block interruptions enabled. This message was ignored>
+Assistant: Hello...<|7.0|>I am calling about my appointment.
+User: I can help with that. Would you like to create a demo patient profile first? I just need your first and last name to get started.
+Assistant: My name is...<|7.0|>Robert.
+User: Thanks, Robert. Could you please tell me your last name as well?
+Assistant: My last name is...<|7.0|>Smith.
+User: Your patient profile has been created, and your date of birth is July fourth two thousand for demo purposes. How may I help you today?
+Assistant: What was that?...<|7.0|>Can you speak up?
+User: I just confirmed your information for this call. How can I help with your appointment today?
+Assistant: I need to check...<|7.0|>my appointment details.
+User: You don't have any upcoming appointments scheduled? Would you like to book a new appointment?
+Assistant: What was that?...<|7.0|>I didn't hear you.
+User: You don't have any appointments booked right now. Would you like to schedule one?
+Assistant: Oh...<|7.0|>I see.
+User: Let me know if you'd like to book an appointment. Or if there's anything else I can help with.
+Assistant: No...<|7.0|>that is all.
+User: Alright. If you need anything else, just let me know. Have a great day.
+Assistant: Goodbye.
+Agent-action: Ended call

@@ -1,0 +1,22 @@
+=== AI Summary ===
+The call was to schedule a routine annual checkup. The user, James Taylor, created a demo patient profile and booked an appointment with Dr. Zembigniew Lukovsky at Pivot Point Orthopaedics for Thursday, June 25th at 9:30 AM. James was provided with a list of items to bring to the appointment, including his photo ID, insurance card, and current medications, and opted to receive a text reminder with the appointment details. The call was conversational, with James sharing personal anecdotes and the user engaging in friendly conversation, ultimately resulting in a successfully scheduled appointment.
+==================
+
+User: Call may be recorded for quality and training purposes.
+Assistant: Hello there. I'd like to schedule a routine annual checkup please.
+User: I can help with that. Before we get started, would you like to create a demo patient profile? I just need your first and last name.
+Assistant: Well, my name is James Taylor. Named after the singer, you know, my mother loved his music. Do you like James Taylor? Anyway, yes, James Taylor.
+User: Your patient profile is set up and your date of birth is July fourth two thousand for demo purposes.
+Assistant: Oh, tha-
+User: Can I help you today?
+Assistant: Oh, that sounds just fine. You know, I was just telling my neighbor about the time I saw a live performance back in the seventies. The energy in the room was just electric, unlike these phones today that always seem to be dying on me. But yes, I'd like to schedule that checkup.
+User: We have an opening for your annual checkup this Thursday, June twenty fifth at nine thirty AM with z big new Lacoste m d. Would you like to book that slot, or do you prefer a different day or provider?
+Assistant: Oh, Thursday morning sounds lovely. You know, my golden retriever, Buddy, loves his morning walks. The weather has been just beautiful lately, perfect for being outside. But yes, let's go ahead and book that slot for Thursday.
+User: Just to confirm, would you like to book the nine thirty AM slot this Thursday, June twenty fifth?
+Assistant: Yes, ple-
+User: With z big new Lukosky MD for your routine annual checkup.
+Assistant: Yes, please. That sounds perfect.
+User: Your annual checkup is booked for tomorrow, Thursday, June twenty fifth at nine thirty AM with doctor Zembigniew Lukovsky at Pivot Point Orthopaedics. Bring your photo ID, insurance card, a list of your current medications, and any imaging disks you have. Would you like a text reminder with these details?
+Assistant: Yes, a text would be wonderful. You know, it's so hard to keep track of things these days. My memory isn't quite what it used to be, but Buddy always remembers when it's dinner time. Smart dog. Anyway, thank you so much for your help.
+User: You'll get a text with your appointment details soon. If you need anything else or want to reschedule, just let me know. Have a great day, and give Buddy an extra treat from me.
+Assistant: Oh, I certainly will, he'll love that.

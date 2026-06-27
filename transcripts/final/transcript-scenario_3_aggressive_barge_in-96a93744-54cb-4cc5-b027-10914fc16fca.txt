@@ -1,0 +1,23 @@
+=== AI Summary ===
+The caller, identifying himself as David Smith, contacted PivotPoint Orthopedics to request his lab results. The representative was unable to access the results directly due to privacy restrictions and instead offered to notify the clinic support team to follow up with the caller. The caller, who seemed frustrated with the process, agreed to this solution and ended the call after confirming there was nothing else he needed assistance with.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: Yeah, yeah, I get it. Look, I need my lab results, now.
+User: I can help with that. Would you like to create a demo patient profile first? I just need your first and last name to get started.
+Assistant: David Smith. Just get me the results.
+User: Your patient profile is set up. And your date of birth is July fourth two thousand. For demo purposes. How can I help you today? This call may be recorded for quality and training purposes.
+Assistant: Wait, hold on, what do-
+User: Thanks for calling PivotPoint Orthopedics, part of Pretty Good AI.
+Assistant: Can -
+User: How may I help you today?
+Assistant: I just told you, I need my lab results! Can you just give me the numbers?
+User: I don't have access to lab results directly. I can let the clinic support team know you need your lab results, and they'll follow-up soon as possible. Like me to do that?
+Assistant: Wait, hold on, what does that mean? Who signed off on this?
+User: I can't access lab results directly. Or share them over the phone. I can document your request and have the clinic support team follow-up with you. They'll be able to provide you results and answer any questions. Would you like me to let them know to contact you?
+Assistant: Ugh, fine. Do it. But hurry up.
+User: I've let the clinic support team know you need your lab results. They'll get back to you as soon as they can. Is there anything else I can help with right now?
+Assistant: No, that's it. Bye.
+User: Take care. If you need anything else, just call.
+Assistant: Bye.
+Agent-action: Ended call

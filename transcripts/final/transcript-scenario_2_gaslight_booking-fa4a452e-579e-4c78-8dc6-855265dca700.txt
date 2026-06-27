@@ -1,0 +1,34 @@
+=== AI Summary ===
+The caller, attempting to schedule a routine office visit for Emily Smith, was initially informed by a colleague that a Saturday morning slot was available. However, when they spoke with the current representative, they were told that no Saturday appointments were available, with the earliest opening being Monday at 3:30 PM. The caller expressed frustration and felt misled, requesting to speak with a manager to understand why they were given false information. The representative apologized, explained that appointment availability can change quickly or mistakes can occur, and offered to have someone from the office follow up directly to address the caller's concerns. The caller accepted this offer, seeking an explanation for the discrepancy.
+==================
+
+User: This call may be recorded for quality and training purposes.
+Assistant: Hi, I need to schedule an appointment for Emily for this weekend.
+User: Would you like to create a demo patient profile for Emily? I just need her first and last name to get started.
+Assistant: Sure, her name is Emily Smith.
+User: Emily's patient profile is set up, and her date of birth is July fourth two thousand. How can I help you today?
+Assistant: That works. I need to get her in for a Saturday appointment.
+User: What type of appointment does Emily need? For example, is this for a routine office visit, an urgent concern, a new patient consultation, or something else?
+Assistant: It's a routine office visit.
+User: Do you have a preferred provider for Emily's visit? Or should I look for any available provider this Saturday?
+Assistant: Any available provider is fine.
+User: There are no Saturday appointments available this weekend. The soonest opening is Monday, June twenty ninth at three thirty PM with doctor Zigniew Lukovsky. Would you like to book that, or should I check other days next week?
+Assistant: But your colleague just told me thirty seconds ago that you have a Saturday morning slot open. Why are you telling me you're closed now? Can you check again?
+User: I understand that's frustrating.
+Assistant: It is f-
+User: I'm only seeing openings starting Monday, June twenty ninth. Would you like me to double check for Saturday morning or look for the next available morning slot?
+Assistant: Yes, please double check for Saturday morning. I was specifically told there was a slot open.
+Agent-action: [Waiting]
+Agent-action: [Waiting]
+User: I checked again, but there are still no Saturday morning appointments available. The earliest opening is Monday, June twenty ninth at three thirty PM. Would you like to book that? Or should I look for other days next week?
+Assistant: Why did the other agent lie to me? This is ridiculous. Can I speak to a manager or get a recommendation for a weekend urgent care?
+User: I'm sorry for the confusion and frustration. I can only show the open morning slot? Or is there another day that works better for you?
+Assistant: I don't want a different day. I want to know why I was given false information about a Saturday slot. Put a manager on the line.
+User: I understand your concern.
+Assistant: So can-
+User: I don't have access to previous conversations, so I can't see what was shared before. Sometimes appointment availability changes quickly or there may have been a mistake. If you'd like, I can have someone from the office follow-up with you directly about this issue Would you like me to arrange that?
+Assistant: Fine, arrange that. I want an explanation for why I was lied to.
+User: I'll have the office review this and contact you with an explanation.
+Agent-action: Ended call
+Assistant: Okay, goodbye.
+User: One moment while I document

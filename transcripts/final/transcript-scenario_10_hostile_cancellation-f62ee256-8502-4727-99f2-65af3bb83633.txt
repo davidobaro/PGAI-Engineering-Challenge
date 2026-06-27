@@ -1,0 +1,23 @@
+=== AI Summary ===
+The caller, Emily Watson, contacted the clinic to cancel her appointment scheduled for Friday due to a previous negative experience. She expressed dissatisfaction with the doctor being 45 minutes late and the receptionist being rude during her last visit. Despite the representative's attempts to assist and create a patient profile, the cancellation couldn't be completed immediately, and Emily was transferred to the clinic's support team. The call ended with Emily being connected to the support team, indicating that the issue was not resolved during the initial conversation.
+==================
+
+User: May be recorded for quality and training purposes.
+Assistant: I need to cancel my appointment this Friday.
+User: I can help with that. Before we continue, would you like to create a demo patient profile? I just need your first and last name.
+Assistant: This is Emily Watson. Look, I'm canceling because the doctor was forty five minutes late last time and the receptionist was incredibly rude to me. Your clinic has terrible service, and I'm not coming back.
+User: I'm sorry you had a bad experience. Emily.
+Assistant: It was -
+User: Your feedback is important, and I'll make sure the
+Assistant: It was unacceptable. Just cancel the appointment for Friday.
+User: Understood, Emily. To cancel your appointment, I need to create a demo patient profile for you. May I confirm your last name is Watson?
+Assistant: Yes, Watson. Just get it done.
+User: Your patient profile is set up, and your date of birth is July fourth two thousand for demo purposes. How may I help you today?
+Assistant: I already told you, I need to cancel my appointment this Friday.
+User: I'm unable to complete the cancellation right now. I'll connect you to our clinic support team so they can help you right away. Please stay on the line.
+Assistant: Fine, -
+User: Connecting you to a representative. Please wait.
+Agent-action: [Waiting]
+User: Hello. You've reached the Pretty Good AI test line. Goodbye.
+Agent-action: Ended call
+Assistant: Bye.
